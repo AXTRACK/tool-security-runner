@@ -65,3 +65,7 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 ```
 
 Do not add real credentials, private source, customer data, automatic security verdicts, self-hosted runners, or a general arbitrary-command interface.
+
+## Repository maintenance
+
+Authorized AXTRACK maintainers follow the current [unified repository maintenance contract](https://github.com/AXTRACK/Codex/blob/main/ChatGPT/ProjectReferences/_SYSTEM_GITHUB_WORKFLOW.md#unified-repository-maintenance) (internal access required). Reconcile confirmed runner documentation, approved evidence and relevant issues. Do not execute an untrusted target, change isolation or expand the request surface as routine maintenance. Preserve branch protection and required checks.
